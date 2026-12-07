@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saraswathi Nimmaraju | Product Manager · AI Product Manager</title>
+<meta name="description" content="Saraswathi Nimmaraju is a Product Manager with 11+ years building and delivering products across Financial Services, Cybersecurity, Enterprise SaaS and Life Sciences, with hands-on Agentic AI, LLM and MCP experience.">
+<meta property="og:title" content="Saraswathi Nimmaraju | Product Manager · AI Product Manager">
+<meta property="og:description" content="11+ years of product leadership across regulated industries, with hands-on Agentic AI, LLM and MCP experience.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0b1324; --ink-2:#334155; --ink-3:#64748b;
+    --bg:#ffffff; --bg-2:#f6f8fc; --line:#e3e8f0;
+    --accent:#2448c7; --accent-dark:#1a3596; --accent-soft:#edf1ff;
+    --teal:#0e9f8a; --teal-soft:#e6f7f4;
+    --radius:14px; --max:1160px;
+    --shadow:0 1px 2px rgba(11,19,36,.04),0 8px 24px rgba(11,19,36,.06);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+  h1,h2,h3,h4{font-weight:700;line-height:1.2;letter-spacing:-.02em}
+
+  /* Nav */
+  nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px;text-decoration:none}
+  .mono{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--teal));color:#fff;display:grid;place-items:center;font-weight:800;font-size:14px;letter-spacing:.02em}
+  .links{display:flex;gap:28px;list-style:none;align-items:center}
+  .links a{text-decoration:none;font-size:14px;font-weight:500;color:var(--ink-2)}
+  .links a:hover{color:var(--accent)}
+  .links .nav-cta{background:var(--accent);color:#fff;padding:9px 16px;border-radius:8px}
+  .links .nav-cta:hover{background:var(--accent-dark);color:#fff}
+  @media(max-width:900px){.links li:not(:last-child){display:none}}
+
+  /* Hero */
+  .hero{position:relative;padding:84px 0 72px;background:
+      radial-gradient(900px 400px at 85% -10%,rgba(36,72,199,.10),transparent 60%),
+      radial-gradient(700px 360px at -10% 10%,rgba(14,159,138,.08),transparent 60%),
+      var(--bg-2);overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:center}
+  .status{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--teal);background:#fff;border:1px solid var(--line);padding:7px 14px;border-radius:999px;box-shadow:var(--shadow)}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(14,159,138,.18)}
+  .hero h1{font-size:clamp(38px,5vw,60px);margin:22px 0 10px;font-weight:800}
+  .hero .role-line{font-size:clamp(20px,2.4vw,26px);font-weight:600;background:linear-gradient(90deg,var(--accent),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:20px}
+  .hero p.lead{font-size:18px;color:var(--ink-2);max-width:620px}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:9px;font-weight:600;font-size:15px;text-decoration:none;transition:all .15s}
+  .btn.primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(36,72,199,.25)}
+  .btn.primary:hover{background:var(--accent-dark);transform:translateY(-1px)}
+  .btn.ghost{border:1px solid var(--line);color:var(--ink);background:#fff}
+  .btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
+  .btn svg{width:16px;height:16px}
+
+  /* Snapshot card */
+  .snapshot{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 20px 50px rgba(11,19,36,.10);padding:28px}
+  .snapshot h3{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin-bottom:18px}
+  .snap-row{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:14.5px}
+  .snap-row:first-of-type{border-top:none;padding-top:0}
+  .snap-row dt{color:var(--ink-3);font-weight:500}
+  .snap-row dd{font-weight:600;color:var(--ink)}
+  .pills{display:flex;flex-wrap:wrap;gap:6px}
+  .pill{font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+  .pill.t{background:var(--teal-soft);color:var(--teal)}
+  @media(max-width:960px){.hero-grid{grid-template-columns:1fr}}
+
+  /* Stats band */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+  .stat b{display:block;font-size:38px;font-weight:800;line-height:1;background:linear-gradient(90deg,var(--accent),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .stat span{display:block;margin-top:10px;font-size:14px;color:var(--ink-2)}
+  @media(max-width:860px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+  /* Clients */
+  .clients{padding:36px 0;border-bottom:1px solid var(--line)}
+  .clients p{text-align:center;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);margin-bottom:18px}
+  .client-row{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 44px}
+  .client-row span{font-size:20px;font-weight:700;color:#94a3b8;letter-spacing:-.01em}
+
+  /* Sections */
+  section{padding:92px 0}
+  section.alt{background:var(--bg-2)}
+  .sec-label{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+  .sec-title{font-size:clamp(28px,3.6vw,40px);margin-bottom:14px;font-weight:800}
+  .sec-intro{font-size:17px;color:var(--ink-2);max-width:720px;margin-bottom:48px}
+
+  /* Why me */
+  .why{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .why-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
+  .icon{width:44px;height:44px;border-radius:11px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);margin-bottom:18px}
+  .icon.t{background:var(--teal-soft);color:var(--teal)}
+  .icon svg{width:22px;height:22px}
+  .why-card h3{font-size:18px;margin-bottom:8px}
+  .why-card p{font-size:15px;color:var(--ink-2)}
+  @media(max-width:900px){.why{grid-template-columns:1fr}}
+
+  /* AI feature band */
+  .ai-band{background:linear-gradient(135deg,#0b1324 0%,#14224a 60%,#0f3b4a 100%);color:#fff;border-radius:22px;padding:56px;display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center}
+  .ai-band .sec-label{color:#7dd3c7}
+  .ai-band h2{font-size:clamp(26px,3.2vw,36px);font-weight:800;margin-bottom:14px}
+  .ai-band p{color:#cbd5e1;font-size:16.5px}
+  .ai-list{display:grid;gap:14px}
+  .ai-item{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:18px 20px}
+  .ai-item b{display:block;font-size:15.5px;margin-bottom:3px}
+  .ai-item span{font-size:14px;color:#b6c2d6}
+  @media(max-width:900px){.ai-band{grid-template-columns:1fr;padding:36px 28px}}
+
+  /* Cases */
+  .cases{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .case{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;position:relative;overflow:hidden}
+  .case:before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--accent),var(--teal))}
+  .case:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(11,19,36,.10)}
+  .case .tag{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+  .case .big{font-size:44px;font-weight:800;line-height:1;margin:16px 0 4px;color:var(--accent)}
+  .case .big-cap{font-size:13.5px;font-weight:600;color:var(--teal);margin-bottom:16px}
+  .case h3{font-size:19px;margin-bottom:12px}
+  .case dl{display:grid;gap:12px;font-size:14.5px;color:var(--ink-2);flex:1}
+  .case dt{font-weight:700;color:var(--ink);font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:2px}
+  .case .result{margin-top:20px;padding-top:14px;border-top:1px dashed var(--line);font-size:13.5px;font-weight:600;color:var(--ink-2)}
+  @media(max-width:980px){.cases{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:640px){.cases{grid-template-columns:1fr}}
+
+  /* Experience */
+  .role{display:grid;grid-template-columns:240px 1fr;gap:36px;padding:34px 0;border-top:1px solid var(--line)}
+  .role:last-child{border-bottom:1px solid var(--line)}
+  .role .when{display:inline-block;font-size:12.5px;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:3px 10px;border-radius:6px}
+  .role .org{font-weight:700;font-size:18px;margin-top:10px}
+  .role .dom{font-size:13.5px;color:var(--ink-3)}
+  .role h3{font-size:19px;margin-bottom:12px}
+  .role ul{list-style:none;display:grid;gap:9px;color:var(--ink-2)}
+  .role li{position:relative;padding-left:22px}
+  .role li:before{content:"";position:absolute;left:0;top:9px;width:10px;height:2px;background:var(--teal)}
+  .role li b{color:var(--ink)}
+  @media(max-width:760px){.role{grid-template-columns:1fr;gap:10px}}
+
+  /* Skills */
+  .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .skill-group{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+  .skill-group h4{font-size:15px;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+  .chips{display:flex;flex-wrap:wrap;gap:7px}
+  .chip{font-size:13px;padding:5px 11px;border-radius:7px;background:var(--bg-2);border:1px solid var(--line);color:var(--ink-2)}
+  @media(max-width:980px){.skills{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.skills{grid-template-columns:1fr}}
+
+  /* Creds */
+  .creds{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .cred{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 22px;display:flex;gap:14px;align-items:flex-start;box-shadow:var(--shadow)}
+  .cred .icon{margin:0;flex:none;width:40px;height:40px}
+  .cred b{display:block;font-size:15px;margin-bottom:2px}
+  .cred span{font-size:13.5px;color:var(--ink-3)}
+  .cred em{font-style:normal;font-size:11.5px;font-weight:700;color:var(--teal);background:var(--teal-soft);padding:2px 8px;border-radius:4px;margin-left:4px}
+  @media(max-width:860px){.creds{grid-template-columns:1fr}}
+
+  /* Contact */
+  .contact{background:linear-gradient(135deg,var(--accent) 0%,#1b3aa0 55%,var(--teal) 140%);color:#fff;border-radius:22px;padding:64px 48px;text-align:center}
+  .contact h2{font-size:clamp(28px,3.8vw,42px);font-weight:800;margin-bottom:12px}
+  .contact p{color:#dbe4ff;max-width:600px;margin:0 auto 30px;font-size:17px}
+  .contact .cta{justify-content:center}
+  .contact .btn.primary{background:#fff;color:var(--accent);box-shadow:none}
+  .contact .btn.ghost{background:transparent;border-color:rgba(255,255,255,.5);color:#fff}
+  .contact .btn.ghost:hover{border-color:#fff}
+  footer{padding:36px 0;text-align:center;font-size:13px;color:var(--ink-3)}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="logo"><span class="mono">SN</span>Saraswathi Nimmaraju</a>
+    <ul class="links">
+      <li><a href="#why">Why Me</a></li>
+      <li><a href="#ai">AI Product</a></li>
+      <li><a href="#work">Impact</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a class="nav-cta" href="#contact">Get in touch</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="status"><span class="dot"></span>Open to Product Manager &amp; AI PM roles</span>
+        <h1>Saraswathi Nimmaraju</h1>
+        <div class="role-line">Product Manager · AI Product Manager</div>
+        <p class="lead">I build outcome-driven products in complex, regulated industries. I bring 11+ years of turning business goals into roadmaps and shipped releases, along with hands-on work in <strong>Agentic AI, LLMs and MCP</strong>, for enterprise clients like Novartis, Pfizer, Intel and State Street.</p>
+        <div class="cta">
+          <a class="btn primary" href="#work">See my impact
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn ghost" href="resume.pdf" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Résumé</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/saraswathinimmaraju" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>LinkedIn</a>
+        </div>
+      </div>
+
+      <aside class="snapshot" aria-label="Candidate snapshot">
+        <h3>At a glance</h3>
+        <dl>
+          <div class="snap-row"><dt>Target roles</dt><dd>Product Manager · AI Product Manager · Senior PM</dd></div>
+          <div class="snap-row"><dt>Experience</dt><dd>11+ years · 8+ in Agile product delivery</dd></div>
+          <div class="snap-row"><dt>Location</dt><dd>Hyderabad, India · Hybrid or Remote</dd></div>
+          <div class="snap-row"><dt>Domains</dt><dd><div class="pills"><span class="pill">BFSI</span><span class="pill">Cybersecurity</span><span class="pill">SaaS</span><span class="pill">Life Sciences</span></div></dd></div>
+          <div class="snap-row"><dt>AI stack</dt><dd><div class="pills"><span class="pill t">Agentic AI</span><span class="pill t">LLMs</span><span class="pill t">MCP</span><span class="pill t">Prompt Eng.</span></div></dd></div>
+          <div class="snap-row"><dt>Certified</dt><dd>CPO · CSM · PMP (in progress)</dd></div>
+        </dl>
+      </aside>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>11+</b><span>Years leading products and delivery</span></div>
+      <div class="stat"><b>45+</b><span>Engineers led across cross-functional teams</span></div>
+      <div class="stat"><b>90%</b><span>On-time delivery on high-complexity initiatives</span></div>
+      <div class="stat"><b>100%</b><span>Regulatory compliance in cloud environments</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="clients">
+  <div class="wrap">
+    <p>Delivered products for global enterprises</p>
+    <div class="client-row"><span>Novartis</span><span>Pfizer</span><span>Intel</span><span>AMD</span><span>Micron</span><span>State Street</span><span>Bank of America</span></div>
+  </div>
+</div>
+
+<section id="why">
+  <div class="wrap">
+    <div class="sec-label">Why work with me</div>
+    <h2 class="sec-title">A product leader who ships in high-stakes environments</h2>
+    <p class="sec-intro">I combine product thinking, delivery discipline and practical AI fluency, which lets me take products from an idea to measurable results.</p>
+    <div class="why">
+      <div class="why-card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l4-4 4 4 5-6"/></svg></div>
+        <h3>Strategy to outcomes</h3>
+        <p>I turn business goals into a clear vision, a prioritised roadmap and backlogs that engineering teams can deliver, and I track success with KPIs.</p>
+      </div>
+      <div class="why-card">
+        <div class="icon t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="10" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 20c0-2 1-3.8 3-4.5"/></svg></div>
+        <h3>Stakeholder alignment</h3>
+        <p>I build consensus across executives, global business units and engineering. I've aligned 15 stakeholders across 6 departments on shared priorities.</p>
+      </div>
+      <div class="why-card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>Regulated-industry expertise</h3>
+        <p>I've worked deep in BFSI and Pharma, where compliance, quality and auditability are built into the product from day one.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ai" style="padding-top:0">
+  <div class="wrap">
+    <div class="ai-band">
+      <div>
+        <div class="sec-label">AI Product Management</div>
+        <h2>Hands-on with the tools that are reshaping product</h2>
+        <p>I don't just write requirements for AI features; I design and build with AI myself. That gives me a practical sense of what's feasible, how AI products should be scoped and evaluated, and how to drive their adoption.</p>
+      </div>
+      <div class="ai-list">
+        <div class="ai-item"><b>Agentic AI &amp; AI agents</b><span>Designing and implementing agent workflows that automate multi-step business processes.</span></div>
+        <div class="ai-item"><b>Model Context Protocol (MCP)</b><span>Connecting LLMs to real tools and data sources through MCP connectors.</span></div>
+        <div class="ai-item"><b>AI in production</b><span>Shipped AI-driven compliance checks (40% faster remediation) and sped up AI model deployment by 12%.</span></div>
+        <div class="ai-item"><b>LLMs &amp; prompt engineering</b><span>Claude, ChatGPT and Codex, plus generative AI tools for content, video and audio.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="alt">
+  <div class="wrap">
+    <div class="sec-label">Selected Impact</div>
+    <h2 class="sec-title">Results that moved the business</h2>
+    <p class="sec-intro">Representative initiatives, each with the challenge, my approach and the measurable outcome.</p>
+    <div class="cases">
+
+      <article class="case">
+        <span class="tag">AI · Cybersecurity</span>
+        <div class="big">40%</div><div class="big-cap">faster remediation</div>
+        <h3>AI-driven compliance automation</h3>
+        <dl>
+          <div><dt>Challenge</dt>Cloud misconfigurations were caught late, which created regulatory risk.</div>
+          <div><dt>Approach</dt>Made security requirements core product features and automated checks with AI and policy-as-code.</div>
+        </dl>
+        <div class="result">Also reached 100% regulatory compliance</div>
+      </article>
+
+      <article class="case">
+        <span class="tag">Strategy · Financial Services</span>
+        <div class="big">95%</div><div class="big-cap">alignment with business goals</div>
+        <h3>Global roadmap alignment</h3>
+        <dl>
+          <div><dt>Challenge</dt>15 stakeholders across 6 departments had competing priorities on 4 strategic initiatives.</div>
+          <div><dt>Approach</dt>Led feasibility and prioritisation sessions and built one unified roadmap and backlog.</div>
+        </dl>
+        <div class="result">Also reached 90% on-time delivery and reduced scope creep</div>
+      </article>
+
+      <article class="case">
+        <span class="tag">Platform · Life Sciences</span>
+        <div class="big">250+</div><div class="big-cap">users adopted in 4 months</div>
+        <h3>Regulated clinical data platform</h3>
+        <dl>
+          <div><dt>Challenge</dt>A mission-critical clinical database needed frequent releases under strict regulations.</div>
+          <div><dt>Approach</dt>Owned product planning and release governance for a 45+ engineer team.</div>
+        </dl>
+        <div class="result">Also shipped 12 compliant releases and cut support calls from 14% to 6%</div>
+      </article>
+
+      <article class="case">
+        <span class="tag">Analytics · Financial Services</span>
+        <div class="big">47+</div><div class="big-cap">stakeholders with real-time visibility</div>
+        <h3>KPI dashboards for leadership</h3>
+        <dl>
+          <div><dt>Challenge</dt>Leadership had no single, current view of programme health.</div>
+          <div><dt>Approach</dt>Defined the KPIs and delivered Power BI and Tableau dashboards.</div>
+        </dl>
+        <div class="result">Also cut issue resolution time by 12% within 2 months</div>
+      </article>
+
+      <article class="case">
+        <span class="tag">Enterprise SaaS · Global</span>
+        <div class="big">6</div><div class="big-cap">product increments across 4 regions</div>
+        <h3>Multi-region product delivery</h3>
+        <dl>
+          <div><dt>Challenge</dt>Enterprise customers across regions needed coordinated, predictable releases.</div>
+          <div><dt>Approach</dt>Planned scope, wrote 150 user stories and standardised release practices.</div>
+        </dl>
+        <div class="result">Also sped up AI model deployment by 12% and lowered operational costs by 4%</div>
+      </article>
+
+      <article class="case">
+        <span class="tag">Operations · Enterprise SaaS</span>
+        <div class="big">60</div><div class="big-cap">days to a full platform migration</div>
+        <h3>Zero-loss data migration</h3>
+        <dl>
+          <div><dt>Challenge</dt>All legacy product data had to move to a new platform without disrupting delivery teams.</div>
+          <div><dt>Approach</dt>Ran a phased plan with validation checkpoints and clear communication.</div>
+        </dl>
+        <div class="result">Also achieved zero data loss and 99% accuracy</div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-label">Experience</div>
+    <h2 class="sec-title">Career history</h2>
+    <p class="sec-intro">11+ years across product ownership, product delivery and release leadership.</p>
+
+    <div class="role">
+      <div><span class="when">May 2024 – Dec 2025</span><div class="org">State Street</div><div class="dom">Financial Services · Cybersecurity</div></div>
+      <div>
+        <h3>Product Owner &amp; Agile Lead</h3>
+        <ul>
+          <li>Owned the roadmap and backlog for high-complexity cybersecurity initiatives, reaching <b>90% on-time delivery</b>.</li>
+          <li>Aligned 15 global stakeholders across 6 departments, reaching <b>95% alignment</b> with business objectives.</li>
+          <li>Delivered KPI dashboards for 47+ stakeholders, <b>cutting issue resolution time by 12%</b>.</li>
+          <li>Introduced AI and policy-as-code compliance automation, reaching <b>100% regulatory compliance</b>.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="role">
+      <div><span class="when">Nov 2020 – Apr 2024</span><div class="org">ModelN</div><div class="dom">Enterprise SaaS · Life Sciences &amp; High-Tech</div></div>
+      <div>
+        <h3>Senior Technical Lead, Product Delivery</h3>
+        <ul>
+          <li>Delivered <b>6 complex product increments across 4 global regions</b>, reducing time-to-market.</li>
+          <li>Wrote 150 user stories and 10+ process maps, <b>speeding up AI model deployment by 12%</b>.</li>
+          <li>Led a 60-day platform migration with <b>zero data loss and 99% accuracy</b>.</li>
+          <li>Set release, sprint planning and retrospective standards across the product portfolio.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="role">
+      <div><span class="when">Jan 2018 – Nov 2020</span><div class="org">Bank of America</div><div class="dom">Financial Services</div></div>
+      <div>
+        <h3>Software Engineer II, Agile Delivery</h3>
+        <ul>
+          <li>Assessed Agile adoption and documented design plans, improving collaboration across <b>25+ stakeholders</b>.</li>
+          <li>Partnered with 6 cross-functional teams on product positioning and documentation, <b>cutting technical rework by 15%</b>.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="role">
+      <div><span class="when">Nov 2014 – Jan 2018</span><div class="org">Parexel International</div><div class="dom">Pharma &amp; Clinical Research</div></div>
+      <div>
+        <h3>Release Management Lead / Product Facilitator</h3>
+        <ul>
+          <li>Led a <b>45+ engineer team through 12 major regulated releases</b> of a clinical database platform.</li>
+          <li>Led product planning for 2 clinical databases, reaching <b>adoption by 250+ users in 4 months</b>.</li>
+          <li>Reduced customer support calls <b>from 14% to 6%</b> through product documentation.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="alt">
+  <div class="wrap">
+    <div class="sec-label">Capabilities</div>
+    <h2 class="sec-title">Skills &amp; tools</h2>
+    <p class="sec-intro">Core product management skills, combined with current, hands-on AI experience.</p>
+    <div class="skills">
+      <div class="skill-group">
+        <h4>Product Management</h4>
+        <div class="chips"><span class="chip">Product Vision</span><span class="chip">Product Strategy</span><span class="chip">Roadmapping</span><span class="chip">Prioritisation</span><span class="chip">Backlog Refinement</span><span class="chip">User Stories</span><span class="chip">Business Analysis</span><span class="chip">KPIs &amp; Metrics</span></div>
+      </div>
+      <div class="skill-group">
+        <h4>AI Product</h4>
+        <div class="chips"><span class="chip">Agentic AI</span><span class="chip">AI Agents</span><span class="chip">LLMs</span><span class="chip">MCP</span><span class="chip">Prompt Engineering</span><span class="chip">AI Solution Design</span><span class="chip">AI Automation</span></div>
+      </div>
+      <div class="skill-group">
+        <h4>Delivery &amp; Leadership</h4>
+        <div class="chips"><span class="chip">Agile</span><span class="chip">Scrum</span><span class="chip">SAFe</span><span class="chip">Stakeholder Mgmt</span><span class="chip">Risk &amp; Dependencies</span><span class="chip">Release Mgmt</span><span class="chip">Compliance</span></div>
+      </div>
+      <div class="skill-group">
+        <h4>Tools</h4>
+        <div class="chips"><span class="chip">Jira</span><span class="chip">Jira Align</span><span class="chip">Rally</span><span class="chip">Confluence</span><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">GitHub</span><span class="chip">Claude</span><span class="chip">ChatGPT</span><span class="chip">Codex</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="credentials">
+  <div class="wrap">
+    <div class="sec-label">Credentials</div>
+    <h2 class="sec-title">Certifications &amp; education</h2>
+    <div class="creds" style="margin-top:32px">
+      <div class="cred"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M9 14.5L8 22l4-2 4 2-1-7.5"/></svg></div><div><b>Certified Product Owner (CPO)</b><span>EXIN</span></div></div>
+      <div class="cred"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M9 14.5L8 22l4-2 4 2-1-7.5"/></svg></div><div><b>Certified Agile Scrum Master</b><span>EXIN</span></div></div>
+      <div class="cred"><div class="icon t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><b>PMP <em>In progress</em></b><span>Project Management Institute</span></div></div>
+      <div class="cred"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11v5c0 1.5 2.5 3 5 3s5-1.5 5-3v-5"/></svg></div><div><b>Master of Computer Applications</b><span>Acharya Nagarjuna University</span></div></div>
+      <div class="cred"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11v5c0 1.5 2.5 3 5 3s5-1.5 5-3v-5"/></svg></div><div><b>PG Cert., Strategic Digital Marketing</b><span>Postgraduate certification</span></div></div>
+      <div class="cred"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></div><div><b>Technical Writing</b><span>Tech Total Systems</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact">
+      <h2>Hiring a Product Manager or AI PM?</h2>
+      <p>I'd welcome a conversation about how I can help your team build, ship and scale products that deliver measurable results.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:saru.nimmaraju@gmail.com?subject=Product%20Manager%20opportunity">Email me</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/saraswathinimmaraju" target="_blank" rel="noopener">Connect on LinkedIn</a>
+        <a class="btn ghost" href="resume.pdf" target="_blank" rel="noopener">Download résumé</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Saraswathi Nimmaraju · Product Manager · Hyderabad, India</footer>
+
+</body>
+</html>
